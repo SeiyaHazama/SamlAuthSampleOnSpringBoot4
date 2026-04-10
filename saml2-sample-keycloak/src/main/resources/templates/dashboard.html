@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ダッシュボード</title>
+</head>
+
+<body>
+    <h1>ダッシュボード</h1>
+	<p>Keycloakから取得した属性、ロール</p>
+    <p th:text="*{attributes}"></p>
+	<a th:href="@{/shutdown}">ログアウト</a>
+</body>
+
+</html>
